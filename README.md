@@ -1,7 +1,7 @@
 # VeilRoute — Nym Mixnet Privacy Router & Leak Guard for BNB Chain
 
 > **Built for the BNB Chain Privacy Hackathon — Nym Track (`Network Privacy for Wallets, Apps and Agents`)**  
-> Live Demo: **https://newgodev.com/veilroute/** · Full Live-Measured Report: **[ROUTING_REPORT.md](./ROUTING_REPORT.md)**
+> Live Demo: **https://newgodev.github.io/veilroute/** · Full Live-Measured Report: **[ROUTING_REPORT.md](./ROUTING_REPORT.md)**
 
 ## Overview
 
